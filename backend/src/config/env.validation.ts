@@ -27,6 +27,7 @@ export const envValidationSchema = Joi.object({
   REDIS_URL: Joi.string().required().trim(),
   ENCRYPTION_KEY: Joi.string().required().trim(),
   STELLAR_NETWORK: Joi.string().default('testnet').trim(),
+  ANCHOR_HOME_DOMAIN: Joi.string().default('testanchor.stellar.org').trim(),
   DATABASE_PASSWORD: Joi.string().optional().allow('').trim(),
   DATABASE_POOL_MIN: Joi.number().integer().min(0),
   DATABASE_POOL_MAX: Joi.number().integer().positive(),
