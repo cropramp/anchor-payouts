@@ -79,6 +79,7 @@ import { DataRetentionModule } from './data-retention/data-retention.module';
 import { TradersModule } from './traders/traders.module';
 import { DealSummaryModule } from './deal-summary/deal-summary.module';
 import { DisputesModule } from './disputes/disputes.module';
+import { AnchorsModule } from './anchors/anchors.module';
 
 const conditionalModules = [];
 if (process.env.NODE_ENV !== 'test') {
@@ -166,6 +167,7 @@ if (process.env.NODE_ENV !== 'test') {
     TradersModule,
     DealSummaryModule,
     DisputesModule,
+    AnchorsModule,
   ],
   providers: [
     PublicStatsService,
